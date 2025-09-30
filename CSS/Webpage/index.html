@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            background-color: rgb(0, 166, 199);
+            width: 100%;
+            height: 40px;
+        }
+
+        .section1 {
+            float: left;
+            width: 33.33%;
+            background-color: palegreen;
+            height: 40px;
+        }
+
+        .section2 {
+            float: left;
+            width: 33.33%;
+            background-color: red;
+            height: 40px;
+        }
+
+        .section3 {
+            float: left;
+            width: 33.33%;
+            background-color: orange;
+            height: 40px;
+        }
+
+        .header2 {
+            background-color: rgb(108, 165, 42);
+            width: 100%;
+            height: 100px;
+
+        }
+
+        .sticky {
+            width: 100%;
+            height: 100px;
+            position: sticky;
+            top: 0px;
+            background-color: red;
+        }
+
+        .hsection1 {
+            float: right;
+            width: 50%;
+            background-color: beige;
+            height: 100px;
+        }
+
+        .hsection2 {
+            float: left;
+            width: 50%;
+            background-color: aqua;
+            height: 100px;
+        }
+
+        .header3 {
+            background-color: rgb(190, 205, 50);
+            width: 100%;
+            height: 550px;
+        }
+
+        .header4 {
+            background-color: rgb(0, 166, 199);
+            width: 100%;
+            height: 200px;
+        }
+
+        .h4sec1 {
+            background-color: rgb(11, 169, 221);
+            width: 25%;
+            height: 300px;
+            float: left;
+        }
+
+        .h4sec2 {
+            background-color: rgb(14, 207, 14);
+            width: 25%;
+            height: 300px;
+            float: left;
+        }
+
+        .h4sec3 {
+            background-color: rgb(204, 15, 204);
+            width: 25%;
+            height: 300px;
+            float: left;
+        }
+
+        .h4sec4 {
+            background-color: rgba(233, 7, 7, 0.918);
+            width: 25%;
+            height: 300px;
+            float: left;
+        }
+
+
+        .header5 {
+            background-color: greenyellow;
+            width: 100%;
+            height: 800px;
+        }
+
+        .h5sec1 {
+            background-color: aqua;
+            width: 60%;
+            height: 800px;
+            float: left;
+        }
+
+        .sub {
+            background-color: white;
+            width: 80%;
+            height: 200px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: 50px;
+        }
+
+        .sub1 {
+            background-color: pink;
+            width: 35%;
+            height: 120px;
+            margin-left: 40px;
+            margin-top: 20px;
+            float: left;
+            margin-top: 50px;
+            margin-right: 40px;
+        }
+
+        .sub2 {
+            background-color: pink;
+            width: 35%;
+            height: 120px;
+            margin-left: 40px;
+            margin-top: 20px;
+            float: left;
+            margin-top: 50px;
+            margin-right: 40px;
+        }
+
+        .sub3 {
+            background-color: pink;
+            width: 35%;
+            height: 120px;
+            margin-left: 40px;
+            margin-top: 20px;
+            float: left;
+            margin-top: 50px;
+            margin-right: 40px;
+        }
+
+        .sub4 {
+            background-color: pink;
+            width: 35%;
+            height: 120px;
+            margin-left: 40px;
+            margin-top: 20px;
+            float: left;
+            margin-top: 50px;
+            margin-right: 40px;
+        }
+
+        .sub5 {
+            background-color: pink;
+            width: 35%;
+            height: 120px;
+            margin-left: 40px;
+            margin-top: 20px;
+            float: left;
+            margin-top: 50px;
+            margin-right: 40px;
+        }
+
+        .sub6 {
+            background-color: pink;
+            width: 35%;
+            height: 120px;
+            margin-left: 40px;
+            margin-top: 20px;
+            float: left;
+            margin-top: 50px;
+            margin-right: 40px;
+        }
+
+
+        .h5sec2 {
+            background-color: cornsilk;
+            width: 40%;
+            height: 800px;
+            float: right;
+        }
+
+        .sub7 {
+            background-color: rgba(255, 255, 0, 0.712);
+            width: 90%;
+            height: 700px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: 50px;
+        }
+
+        .header6 {
+            background-color: lightsalmon;
+            width: 100%;
+            height: 600px;
+        }
+
+        .h6child {
+            background-color: black;
+            width: 70%;
+            height: 200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .body {
+            background-color: aqua;
+            background-image: url();
+        }
+
+        .header7 {
+            background-color: lightgreen;
+            width: 100%;
+            height: 400px;
+        }
+
+        .box {
+            background-color: white;
+            width: 20%;
+            height: 300px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .box1 {
+            background-color: white;
+            width: 20%;
+            height: 300px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .box2 {
+            background-color: white;
+            width: 20%;
+            height: 300px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .box3 {
+            background-color: white;
+            width: 20%;
+            height: 300px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .header8 {
+            background-color: lightpink;
+            width: 100%;
+            height: 300px;
+            padding-top: 50px;
+        }
+
+        .child {
+            background-color: black;
+            width: 60%;
+            height: 200px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+
+        .header9 {
+            background-color: aquamarine;
+            width: 100%;
+            height: 900px;
+        }
+
+        .h9box1 {
+            background-color: yellow;
+            width: 45%;
+            height: 300px;
+            float: left;
+            margin-left: 30px;
+            margin-top: 100px;
+            margin-bottom: 50px;
+            margin-right: 30px;
+        }
+
+        .h9box2 {
+            background-color: yellow;
+            width: 45%;
+            height: 300px;
+            float: right;
+            margin-left: 30px;
+            margin-top: 100px;
+            margin-bottom: 50px;
+            margin-right: 30px;
+        }
+
+        .h9box3 {
+            background-color: yellow;
+            width: 45%;
+            height: 300px;
+            float: left;
+            margin-left: 30px;
+            margin-top: 20px;
+            margin-bottom: 50px;
+            margin-right: 30px;
+        }
+
+        .h9box4 {
+            background-color: yellow;
+            width: 45%;
+            height: 300px;
+            float: right;
+            margin-left: 30px;
+            margin-top: 20px;
+            margin-bottom: 50px;
+            margin-right: 30px;
+        }
+
+        .header10 {
+            background-color: black;
+            width: 100%;
+            height: 550px;
+            padding-top: 100px;
+        }
+
+        .child1 {
+            background-color: white;
+            width: 60%;
+            height: 200px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+
+        .child2 {
+            background-color: white;
+            width: 80%;
+            height: 150px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+
+        .header11 {
+            background-color: white;
+            width: 100%;
+            height: 600px;
+            padding-top: 100px;
+        }
+
+        .h11child1 {
+            background-color: gray;
+            width: 60%;
+            height: 150px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+
+        .h11child2 {
+            background-color: black;
+            width: 40%;
+            height: 300px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: 25px;
+        }
+
+        .header12 {
+            background-color: aqua;
+            width: 100%;
+            height: 500px;
+        }
+
+        .h12child1 {
+            background-color: beige;
+            width: 40%;
+            height: 500px;
+            float: right;
+            margin-right: 80px;
+            padding-top: 0px;
+        }
+
+        .header13 {
+            background-color: white;
+            width: 100%;
+            height: 300px;
+        }
+
+        .h13child1 {
+            background-color: coral;
+            width: 40%;
+            height: 200px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: 100px;
+            padding-bottom: 50px;
+        }
+
+        .header14 {
+            background-color: greenyellow;
+            width: 100%;
+            height: 500px;
+        }
+
+        .h14box1 {
+            background-color: white;
+            width: 20%;
+            height: 400px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .h14box2 {
+            background-color: white;
+            width: 20%;
+            height: 400px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .h14box3 {
+            background-color: white;
+            width: 20%;
+            height: 400px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .h14box4 {
+            background-color: white;
+            width: 20%;
+            height: 400px;
+            float: left;
+            margin-right: 30px;
+            margin-left: 30px;
+            margin-top: 50px;
+        }
+
+        .header15 {
+            background-color: black;
+            width: 100%;
+            height: 300px;
+        }
+
+        .h15child {
+            background-color: wheat;
+            width: 60%;
+            height: 200px;
+            margin-right: auto;
+            margin-left: auto;
+            padding-top: 25px;
+            padding-bottom: 25px;
+        }
+
+        .header16 {
+            background-color: purple;
+            width: 100%;
+            height: 600px;
+        }
+
+        .h16box1 {
+            background-color: peru;
+            width: 30%;
+            height: 400px;
+            float: left;
+            margin-right: 15px;
+            margin-left: 15px;
+            margin-top: 50px;
+        }
+
+        .h16box2 {
+            background-color: peru;
+            width: 30%;
+            height: 400px;
+            float: left;
+            margin-right: 15px;
+            margin-left: 15px;
+            margin-top: 50px;
+        }
+
+        .h16box3 {
+            background-color: peru;
+            width: 30%;
+            height: 400px;
+            float: left;
+            margin-right: 15px;
+            margin-left: 15px;
+            margin-top: 50px;
+        }
+
+        .header17 {
+            background-color: red;
+            width: 100%;
+            height: 300px;
+        }
+
+        .h17box1 {
+            background-color: gold;
+            width: 24%;
+            height: 300px;
+            float: left;
+            margin-right: 5px;
+            margin-left: 5px;
+            margin-top: 0px;
+        }
+
+        .h17box2 {
+            background-color: gold;
+            width: 24%;
+            height: 300px;
+            float: left;
+            margin-right: 5px;
+            margin-left: 5px;
+            margin-top: 0px;
+        }
+
+        .h17box3 {
+            background-color: gold;
+            width: 24%;
+            height: 300px;
+            float: left;
+            margin-right: 5px;
+            margin-left: 5px;
+            margin-top: 0px;
+        }
+
+        .h17box4 {
+            background-color: gold;
+            width: 24%;
+            height: 300px;
+            float: left;
+            margin-right: 5px;
+            margin-left: 5px;
+            margin-top: 0px;
+        }
+
+
+        .header18 {
+            background-color: wheat;
+            width: 100%;
+            height: 700px;
+        }
+
+        .h18sec1 {
+            background-color: black;
+            width: 100%;
+            height: 500px;
+        }
+
+        .h18box1 {
+            background-color: white;
+            width: 20%;
+            height: 400px;
+            float: left;
+            margin-right: 10px;
+            margin-left: 10px;
+            margin-top: 20px;
+        }
+
+        .h18box2 {
+            background-color: white;
+            width: 20%;
+            height: 400px;
+            float: left;
+            margin-right: 10px;
+            margin-left: 10px;
+            margin-top: 20px;
+        }
+
+        .h18box3 {
+            background-color: white;
+            width: 20%;
+            height: 400px;
+            float: left;
+            margin-right: 10px;
+            margin-left: 10px;
+            margin-top: 20px;
+        }
+
+        .h18box4 {
+            background-color: white;
+            width: 30%;
+            height: 400px;
+            float: left;
+            margin-right: 10px;
+            margin-left: 10px;
+            margin-top: 20px;
+        }
+
+        .h18sec2 {
+            background-color: black;
+            width: 100%;
+            height: 200px;
+        }
+
+        .h18child {
+            background-color: cornsilk;
+            width: 70%;
+            height: 100px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-top: 25px;
+            padding-bottom: 25px;
+        }
+
+
+        @media screen and (max-width:1000px) {
+            body {
+                background-color: rgb(51, 255, 0);
+            }
+
+            .h4sec1,
+            .h4sec2,
+            .h4sec3,
+            .h4sec4 {
+                width: 25%;
+            }
+        }
+
+        @media screen and (max-width:800px) {
+            body {
+                background-color: orange;
+            }
+
+            .h4sec1,
+            .h4sec2,
+            .h4sec3,
+            .h4sec4 {
+                width: 50%;
+            }
+        }
+
+        @media screen and (max-width:600px) {
+            body {
+                background-color: aqua;
+            }
+
+            .h4sec1,
+            .h4sec2,
+            .h4sec3,
+            .h4sec4 {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="section1">
+            <h2 style="text-align: center; padding-top: 10px;">198 West 21th street, Suite 721 New York 10016</h2>
+        </div>
+        <div class="section2">
+            <h1 style="text-align: center;">youremail@email.com</h1>
+        </div>
+        <div class="section3">
+            <h1 style="text-align: center;">+923423575691</h1>
+        </div>
+    </div>
+    <div class="sticky">
+        <div class="header2">
+            <div style="padding-top: 30px; padding-left: 30px;  " class="hsection1">
+                <a style="text-decoration: none; ;" href="">Home</a>
+                <a style="text-decoration: none;" href="">About</a>
+                <a style="text-decoration: none;" href="">Teacher</a>
+                <a style="text-decoration: none;" href="">Courses</a>
+                <a style="text-decoration: none;" href="">Pricing</a>
+                <a style="text-decoration: none;" href="">Blog</a>
+                <a style="text-decoration: none;" href="">Contact</a>
+            </div>
+            <div class="hsection2">
+                <h1 style="margin-top: 30px; margin-left: 50px;">Kiddos</h1>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="header3">
+    </div>
+    <div class="header4">
+        <div style="text-align: center; padding-top: 50px;" class="h4sec1">
+            <h1>Certified Teachers</h1>
+            <p>Even the all powerful Pointing has no control about the blind texts it is an almost unorthographic.
+            </p>
+        </div>
+        <div style="text-align: center; padding-top: 50px;" class="h4sec2">
+            <h1>Special Education</h1>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.
+            </p>
+        </div>
+        <div style="text-align: center; padding-top: 50px;" class="h4sec3">
+            <h1>Book & Library</h1>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.
+            </p>
+        </div>
+        <div style="text-align: center; padding-top: 50px;" class="h4sec4">
+            <h1>Certification</h1>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.
+            </p>
+        </div>
+        <div>
+            <div style="text-align: center;" class="header5">
+                <div class="h5sec1">
+                    <div class="sub">
+                        <h1>What We Offer</h1>
+                        <p>On her way she met a copy. The copy warned the Little Blind Text, that where it came from
+                            it would have been rewritten a thousand times and everything that was left from its
+                            origin would be the word.</p>
+                    </div>
+                    <div class="sub1">
+                        <h1>Safety First</h1>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                    </div>
+                    <div class="sub2">
+                        <h1>Regular Classes</h1>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                    </div>
+                    <div class="sub3">
+                        <h1>Certified Teachers</h1>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                    </div>
+                    <div class="sub4">
+                        <h1>Sufficient Classrooms</h1>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                    </div>
+                    <div class="sub5">
+                        <h1>Creative Lessons</h1>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                    </div>
+                    <div class="sub6">
+                        <h1>Sports Facilities</h1>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                    </div>
+                </div>
+                <div class="h5sec2">
+                    <div class="sub7">
+                        <h1>Welcome to Kiddos Learning School</h1>
+                        <p>On her way she met a copy. The copy warned the Little Blind Text, that where it came from
+                            it would have been rewritten a thousand times and everything that was left from its
+                            origin would be the word.
+                            Separated they live in Bookmarksgrove right at the coast of the Semantics, a large
+                            language ocean. A small river named Duden flows by their place and supplies it with the
+                            necessary regelialia. And if she hasn’t been rewritten, then they are still using her.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="header6">
+                    <div class="h6child"></div>
+                </div>
+
+            </div>
+            <div>
+                <div class="header7">
+                    <div class="box"></div>
+                    <div class="box1"></div>
+                    <div class="box2"></div>
+                    <div class="box3"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header8">
+                    <div class="child"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header9">
+                    <div class="h9box1"></div>
+                    <div class="h9box2"></div>
+                    <div class="h9box3"></div>
+                    <div class="h9box4"></div>
+
+                </div>
+            </div>
+            <div>
+                <div class="header10">
+                    <div class="child1"></div>
+                    <div class="child2"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header11">
+                    <div class="h11child1"></div>
+                    <div class="h11child2"></div>
+
+                </div>
+            </div>
+            <div>
+                <div class="header12">
+                    <div class="h12child1">
+                        <div class="h12child1"></div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="header13">
+                    <div class="h13child1"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header14">
+                    <div class="h14box1"></div>
+                    <div class="h14box2"></div>
+                    <div class="h14box3"></div>
+                    <div class="h14box4"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header15">
+                    <div class="h15child"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header16">
+                    <div class="h16box1"></div>
+                    <div class="h16box1"></div>
+                    <div class="h16box1"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header17">
+                    <div class="h17box1"></div>
+                    <div class="h17box2"></div>
+                    <div class="h17box3"></div>
+                    <div class="h17box4"></div>
+                </div>
+            </div>
+            <div>
+                <div class="header18">
+                    <div class="h18sec1">
+                        <div class="h18box1"></div>
+                        <div class="h18box2"></div>
+                        <div class="h18box3"></div>
+                        <div class="h18box4"></div>
+                    </div>
+                    <div>
+                        <div class="h18sec2">
+                            <div class="h18child"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+</body>
+
+</html>
